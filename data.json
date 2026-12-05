@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "update_time": "2026-12-04T19:10:36+08:00",
+  "update_time": "2026-12-05T11:44:37+08:00",
   "mode": "live",
   "a_share": {
     "indexes": [
@@ -373,7 +373,7 @@
           "status": "fresh",
           "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-04",
-          "fetched_at": "2026-12-04T19:10:36+08:00",
+          "fetched_at": "2026-12-05T11:44:37+08:00",
           "reason": ""
         },
         "code": "000001",
@@ -748,7 +748,7 @@
           "status": "fresh",
           "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-04",
-          "fetched_at": "2026-12-04T19:10:36+08:00",
+          "fetched_at": "2026-12-05T11:44:37+08:00",
           "reason": ""
         },
         "code": "399001",
@@ -1123,7 +1123,7 @@
           "status": "fresh",
           "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-04",
-          "fetched_at": "2026-12-04T19:10:36+08:00",
+          "fetched_at": "2026-12-05T11:44:37+08:00",
           "reason": ""
         },
         "code": "399006",
@@ -1518,7 +1518,7 @@
         "status": "fresh",
         "source": "乐咕乐股 · 沪深A股赚钱效应快照",
         "trade_date": "2026-12-04",
-        "fetched_at": "2026-12-04T19:10:36+08:00",
+        "fetched_at": "2026-12-05T11:44:37+08:00",
         "reason": "独立备用口径：沪深A股（不含B股）；涨跌停使用同一来源",
         "observed_at": "2026-12-04T15:00:00+08:00",
         "session": "closed"
@@ -1894,7 +1894,7 @@
         "status": "cached",
         "source": "东方财富 · 沪深港通北向合计历史净买额",
         "trade_date": "2024-08-16",
-        "fetched_at": "2026-12-04T19:10:36+08:00",
+        "fetched_at": "2026-12-05T11:44:37+08:00",
         "reason": "2024-08-19起不再披露每日净买额；仅展示此前历史，非当日资金流"
       }
     },
@@ -2002,7 +2002,7 @@
         "status": "fresh",
         "source": "Sentiment Lab · 自定义公式 v2",
         "trade_date": "2026-12-04",
-        "fetched_at": "2026-12-04T19:10:36+08:00",
+        "fetched_at": "2026-12-05T11:44:37+08:00",
         "reason": "参考评分：有效输入覆盖原公式70%，按有效权重归一；盘中或不同日的成交额不纳入，不与完整收盘评分直接比较，不写入收盘历史",
         "session": "closed"
       }
@@ -2010,13 +2010,9 @@
   },
   "us_market": {
     "vix": {
-      "value": 18.46,
-      "change_pct": 0.44,
+      "value": 21.67,
+      "change_pct": 17.39,
       "history": [
-        {
-          "date": "2026-07-31",
-          "value": 15.99
-        },
         {
           "date": "2026-08-03",
           "value": 15.86
@@ -2372,24 +2368,24 @@
         {
           "date": "2026-12-03",
           "value": 18.46
+        },
+        {
+          "date": "2026-12-04",
+          "value": 21.67
         }
       ],
       "meta": {
         "status": "fresh",
         "source": "Yahoo Finance · ^VIX",
-        "trade_date": "2026-12-03",
-        "fetched_at": "2026-12-04T19:10:36+08:00",
+        "trade_date": "2026-12-04",
+        "fetched_at": "2026-12-05T11:44:37+08:00",
         "reason": ""
       }
     },
     "sp500": {
-      "value": 7405.98,
-      "change_pct": 0.06,
+      "value": 7297.07,
+      "change_pct": -1.47,
       "history": [
-        {
-          "date": "2026-07-29",
-          "value": 7316.15
-        },
         {
           "date": "2026-07-30",
           "value": 7437.63
@@ -2745,13 +2741,17 @@
         {
           "date": "2026-12-03",
           "value": 7405.98
+        },
+        {
+          "date": "2026-12-04",
+          "value": 7297.07
         }
       ],
       "meta": {
         "status": "fresh",
         "source": "Yahoo Finance · ^GSPC",
-        "trade_date": "2026-12-03",
-        "fetched_at": "2026-12-04T19:10:36+08:00",
+        "trade_date": "2026-12-04",
+        "fetched_at": "2026-12-05T11:44:37+08:00",
         "reason": ""
       }
     }
