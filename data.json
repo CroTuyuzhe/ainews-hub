@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
-  "update_time": "2026-12-05T11:44:37+08:00",
+  "update_time": "2026-12-08T07:57:36+08:00",
   "mode": "live",
   "a_share": {
     "indexes": [
       {
-        "value": 3618.69,
-        "change_pct": -1.24,
+        "value": 3600.62,
+        "change_pct": -0.5,
         "history": [
-          {
-            "date": "2026-07-24",
-            "value": 3814.2
-          },
           {
             "date": "2026-07-27",
             "value": 3858.25
@@ -367,26 +363,26 @@
           {
             "date": "2026-12-04",
             "value": 3618.69
+          },
+          {
+            "date": "2026-12-07",
+            "value": 3600.62
           }
         ],
         "meta": {
           "status": "fresh",
           "source": "腾讯财经 · 指数日线备用源",
-          "trade_date": "2026-12-04",
-          "fetched_at": "2026-12-05T11:44:37+08:00",
+          "trade_date": "2026-12-07",
+          "fetched_at": "2026-12-08T07:57:36+08:00",
           "reason": ""
         },
         "code": "000001",
         "name": "上证指数"
       },
       {
-        "value": 10701.06,
-        "change_pct": -3.03,
+        "value": 10599.24,
+        "change_pct": -0.95,
         "history": [
-          {
-            "date": "2026-07-24",
-            "value": 13774.68
-          },
           {
             "date": "2026-07-27",
             "value": 14148.73
@@ -742,26 +738,26 @@
           {
             "date": "2026-12-04",
             "value": 10701.06
+          },
+          {
+            "date": "2026-12-07",
+            "value": 10599.24
           }
         ],
         "meta": {
           "status": "fresh",
           "source": "腾讯财经 · 指数日线备用源",
-          "trade_date": "2026-12-04",
-          "fetched_at": "2026-12-05T11:44:37+08:00",
+          "trade_date": "2026-12-07",
+          "fetched_at": "2026-12-08T07:57:36+08:00",
           "reason": ""
         },
         "code": "399001",
         "name": "深证成指"
       },
       {
-        "value": 2354.09,
-        "change_pct": -4.48,
+        "value": 2301.07,
+        "change_pct": -2.25,
         "history": [
-          {
-            "date": "2026-07-24",
-            "value": 3480.87
-          },
           {
             "date": "2026-07-27",
             "value": 3590.79
@@ -1117,13 +1113,17 @@
           {
             "date": "2026-12-04",
             "value": 2354.09
+          },
+          {
+            "date": "2026-12-07",
+            "value": 2301.07
           }
         ],
         "meta": {
           "status": "fresh",
           "source": "腾讯财经 · 指数日线备用源",
-          "trade_date": "2026-12-04",
-          "fetched_at": "2026-12-05T11:44:37+08:00",
+          "trade_date": "2026-12-07",
+          "fetched_at": "2026-12-08T07:57:36+08:00",
           "reason": ""
         },
         "code": "399006",
@@ -1507,20 +1507,20 @@
       }
     },
     "market_sentiment": {
-      "value": 5199,
+      "value": 5089,
       "change_pct": null,
       "history": [],
-      "up_count": 449,
-      "down_count": 4750,
-      "limit_up": 39,
-      "limit_down": 67,
+      "up_count": 1534,
+      "down_count": 3555,
+      "limit_up": 53,
+      "limit_down": 49,
       "meta": {
         "status": "fresh",
         "source": "乐咕乐股 · 沪深A股赚钱效应快照",
-        "trade_date": "2026-12-04",
-        "fetched_at": "2026-12-05T11:44:37+08:00",
+        "trade_date": "2026-12-07",
+        "fetched_at": "2026-12-08T07:57:36+08:00",
         "reason": "独立备用口径：沪深A股（不含B股）；涨跌停使用同一来源",
-        "observed_at": "2026-12-04T15:00:00+08:00",
+        "observed_at": "2026-12-07T15:00:00+08:00",
         "session": "closed"
       }
     },
@@ -1894,12 +1894,12 @@
         "status": "cached",
         "source": "东方财富 · 沪深港通北向合计历史净买额",
         "trade_date": "2024-08-16",
-        "fetched_at": "2026-12-05T11:44:37+08:00",
+        "fetched_at": "2026-12-08T07:57:36+08:00",
         "reason": "2024-08-19起不再披露每日净买额；仅展示此前历史，非当日资金流"
       }
     },
     "panic_index": {
-      "value": 79.3,
+      "value": 60.5,
       "change_pct": null,
       "history": [
         {
@@ -1983,17 +1983,17 @@
       "components": [
         {
           "name": "下跌占比",
-          "score": 91.36,
+          "score": 69.86,
           "base_weight": 0.4,
           "weight": 0.5714285714285715,
-          "contribution": 52.21
+          "contribution": 39.92
         },
         {
           "name": "跌停占比",
-          "score": 63.21,
+          "score": 48.04,
           "base_weight": 0.3,
           "weight": 0.4285714285714286,
-          "contribution": 27.09
+          "contribution": 20.59
         }
       ],
       "calculation_mode": "partial",
@@ -2001,8 +2001,8 @@
       "meta": {
         "status": "fresh",
         "source": "Sentiment Lab · 自定义公式 v2",
-        "trade_date": "2026-12-04",
-        "fetched_at": "2026-12-05T11:44:37+08:00",
+        "trade_date": "2026-12-07",
+        "fetched_at": "2026-12-08T07:57:36+08:00",
         "reason": "参考评分：有效输入覆盖原公式70%，按有效权重归一；盘中或不同日的成交额不纳入，不与完整收盘评分直接比较，不写入收盘历史",
         "session": "closed"
       }
@@ -2010,13 +2010,9 @@
   },
   "us_market": {
     "vix": {
-      "value": 21.67,
-      "change_pct": 17.39,
+      "value": 23.26,
+      "change_pct": 7.34,
       "history": [
-        {
-          "date": "2026-08-03",
-          "value": 15.86
-        },
         {
           "date": "2026-08-04",
           "value": 16.5
@@ -2372,24 +2368,24 @@
         {
           "date": "2026-12-04",
           "value": 21.67
+        },
+        {
+          "date": "2026-12-07",
+          "value": 23.26
         }
       ],
       "meta": {
         "status": "fresh",
         "source": "Yahoo Finance · ^VIX",
-        "trade_date": "2026-12-04",
-        "fetched_at": "2026-12-05T11:44:37+08:00",
+        "trade_date": "2026-12-07",
+        "fetched_at": "2026-12-08T07:57:36+08:00",
         "reason": ""
       }
     },
     "sp500": {
-      "value": 7297.07,
-      "change_pct": -1.47,
+      "value": 7222.54,
+      "change_pct": -1.02,
       "history": [
-        {
-          "date": "2026-07-30",
-          "value": 7437.63
-        },
         {
           "date": "2026-07-31",
           "value": 7489.72
@@ -2745,13 +2741,17 @@
         {
           "date": "2026-12-04",
           "value": 7297.07
+        },
+        {
+          "date": "2026-12-07",
+          "value": 7222.54
         }
       ],
       "meta": {
         "status": "fresh",
         "source": "Yahoo Finance · ^GSPC",
-        "trade_date": "2026-12-04",
-        "fetched_at": "2026-12-05T11:44:37+08:00",
+        "trade_date": "2026-12-07",
+        "fetched_at": "2026-12-08T07:57:36+08:00",
         "reason": ""
       }
     }
