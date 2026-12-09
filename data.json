@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "update_time": "2026-12-09T06:00:21+08:00",
+  "update_time": "2026-12-09T14:57:32+08:00",
   "mode": "live",
   "a_share": {
     "indexes": [
@@ -371,9 +371,9 @@
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
+          "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-08",
-          "fetched_at": "2026-12-09T06:00:21+08:00",
+          "fetched_at": "2026-12-09T14:57:32+08:00",
           "reason": ""
         },
         "code": "000001",
@@ -746,9 +746,9 @@
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
+          "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-08",
-          "fetched_at": "2026-12-09T06:00:21+08:00",
+          "fetched_at": "2026-12-09T14:57:32+08:00",
           "reason": ""
         },
         "code": "399001",
@@ -1121,9 +1121,9 @@
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
+          "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-08",
-          "fetched_at": "2026-12-09T06:00:21+08:00",
+          "fetched_at": "2026-12-09T14:57:32+08:00",
           "reason": ""
         },
         "code": "399006",
@@ -1499,29 +1499,29 @@
       "vs_20day_avg": -5.54,
       "baseline_days": 20,
       "meta": {
-        "status": "fresh",
+        "status": "cached",
         "source": "东方财富 · 上证综指与深证综指日线成交额（含B股，不含北交所；亿元）",
         "trade_date": "2026-12-08",
         "fetched_at": "2026-12-09T06:00:21+08:00",
-        "reason": ""
+        "reason": "成交额不可用：ValueError"
       }
     },
     "market_sentiment": {
-      "value": 5262,
+      "value": 5137,
       "change_pct": null,
       "history": [],
-      "up_count": 4950,
-      "down_count": 312,
-      "limit_up": 108,
-      "limit_down": 4,
+      "up_count": 971,
+      "down_count": 4166,
+      "limit_up": 52,
+      "limit_down": 13,
       "meta": {
         "status": "fresh",
-        "source": "东方财富 · 上证综指＋深证综指成分涨跌家数（含B股，不含北交所） / AKShare · A股涨跌停池",
-        "trade_date": "2026-12-08",
-        "fetched_at": "2026-12-09T06:00:21+08:00",
-        "reason": "涨跌停池为独立A股口径（各板块涨跌停制度不同）",
-        "observed_at": "2026-12-08T16:11:57+08:00",
-        "session": "closed"
+        "source": "乐咕乐股 · 沪深A股赚钱效应快照",
+        "trade_date": "2026-12-09",
+        "fetched_at": "2026-12-09T14:57:32+08:00",
+        "reason": "独立备用口径：沪深A股（不含B股）；涨跌停使用同一来源",
+        "observed_at": "2026-12-09T14:55:00+08:00",
+        "session": "intraday"
       }
     },
     "north_flow": {
@@ -1894,12 +1894,12 @@
         "status": "cached",
         "source": "东方财富 · 沪深港通北向合计历史净买额",
         "trade_date": "2024-08-16",
-        "fetched_at": "2026-12-09T06:00:21+08:00",
+        "fetched_at": "2026-12-09T14:57:32+08:00",
         "reason": "2024-08-19起不再披露每日净买额；仅展示此前历史，非当日资金流"
       }
     },
     "panic_index": {
-      "value": 18.4,
+      "value": 54.9,
       "change_pct": null,
       "history": [
         {
@@ -1983,36 +1983,32 @@
           "value": 18.4
         }
       ],
-      "label": "乐观",
+      "label": "恐慌",
       "components": [
         {
           "name": "下跌占比",
-          "score": 5.93,
-          "weight": 0.4,
-          "contribution": 2.37
+          "score": 81.1,
+          "base_weight": 0.4,
+          "weight": 0.5714285714285715,
+          "contribution": 46.34
         },
         {
           "name": "跌停占比",
-          "score": 3.57,
-          "weight": 0.3,
-          "contribution": 1.07
-        },
-        {
-          "name": "成交额偏离",
-          "score": 50,
-          "weight": 0.3,
-          "contribution": 15.0
+          "score": 20.0,
+          "base_weight": 0.3,
+          "weight": 0.4285714285714286,
+          "contribution": 8.57
         }
       ],
-      "calculation_mode": "complete",
-      "coverage": 1,
+      "calculation_mode": "partial",
+      "coverage": 0.7,
       "meta": {
         "status": "fresh",
         "source": "Sentiment Lab · 自定义公式 v2",
-        "trade_date": "2026-12-08",
-        "fetched_at": "2026-12-09T06:00:21+08:00",
-        "reason": "同日完整输入，按原公式40% / 30% / 30%计算",
-        "session": "closed"
+        "trade_date": "2026-12-09",
+        "fetched_at": "2026-12-09T14:57:32+08:00",
+        "reason": "参考评分：有效输入覆盖原公式70%，按有效权重归一；盘中或不同日的成交额不纳入，不与完整收盘评分直接比较，不写入收盘历史",
+        "session": "intraday"
       }
     }
   },
@@ -2386,7 +2382,7 @@
         "status": "fresh",
         "source": "Yahoo Finance · ^VIX",
         "trade_date": "2026-12-08",
-        "fetched_at": "2026-12-09T06:00:21+08:00",
+        "fetched_at": "2026-12-09T14:57:32+08:00",
         "reason": ""
       }
     },
@@ -2759,7 +2755,7 @@
         "status": "fresh",
         "source": "Yahoo Finance · ^GSPC",
         "trade_date": "2026-12-08",
-        "fetched_at": "2026-12-09T06:00:21+08:00",
+        "fetched_at": "2026-12-09T14:57:32+08:00",
         "reason": ""
       }
     }
