@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
-  "update_time": "2026-12-18T09:38:48+08:00",
+  "update_time": "2026-12-19T00:26:53+08:00",
   "mode": "live",
   "a_share": {
     "indexes": [
       {
-        "value": 3616.04,
-        "change_pct": -0.17,
+        "value": 3619.74,
+        "change_pct": 0.1,
         "history": [
-          {
-            "date": "2026-08-06",
-            "value": 3900.35
-          },
           {
             "date": "2026-08-07",
             "value": 3940.04
@@ -367,26 +363,26 @@
           {
             "date": "2026-12-17",
             "value": 3616.04
+          },
+          {
+            "date": "2026-12-18",
+            "value": 3619.74
           }
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
-          "trade_date": "2026-12-17",
-          "fetched_at": "2026-12-18T09:38:48+08:00",
+          "source": "腾讯财经 · 指数日线备用源",
+          "trade_date": "2026-12-18",
+          "fetched_at": "2026-12-19T00:26:53+08:00",
           "reason": ""
         },
         "code": "000001",
         "name": "上证指数"
       },
       {
-        "value": 10813.23,
-        "change_pct": 0.07,
+        "value": 10722.55,
+        "change_pct": -0.84,
         "history": [
-          {
-            "date": "2026-08-06",
-            "value": 14110.12
-          },
           {
             "date": "2026-08-07",
             "value": 14311.01
@@ -742,26 +738,26 @@
           {
             "date": "2026-12-17",
             "value": 10813.23
+          },
+          {
+            "date": "2026-12-18",
+            "value": 10722.55
           }
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
-          "trade_date": "2026-12-17",
-          "fetched_at": "2026-12-18T09:38:48+08:00",
+          "source": "腾讯财经 · 指数日线备用源",
+          "trade_date": "2026-12-18",
+          "fetched_at": "2026-12-19T00:26:53+08:00",
           "reason": ""
         },
         "code": "399001",
         "name": "深证成指"
       },
       {
-        "value": 2366.47,
-        "change_pct": 0.31,
+        "value": 2338.39,
+        "change_pct": -1.19,
         "history": [
-          {
-            "date": "2026-08-06",
-            "value": 3515.56
-          },
           {
             "date": "2026-08-07",
             "value": 3563.12
@@ -1117,13 +1113,17 @@
           {
             "date": "2026-12-17",
             "value": 2366.47
+          },
+          {
+            "date": "2026-12-18",
+            "value": 2338.39
           }
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
-          "trade_date": "2026-12-17",
-          "fetched_at": "2026-12-18T09:38:48+08:00",
+          "source": "腾讯财经 · 指数日线备用源",
+          "trade_date": "2026-12-18",
+          "fetched_at": "2026-12-19T00:26:53+08:00",
           "reason": ""
         },
         "code": "399006",
@@ -1499,29 +1499,29 @@
       "vs_20day_avg": -16.85,
       "baseline_days": 20,
       "meta": {
-        "status": "fresh",
+        "status": "cached",
         "source": "东方财富 · 上证综指与深证综指日线成交额（含B股，不含北交所；亿元）",
         "trade_date": "2026-12-17",
         "fetched_at": "2026-12-18T09:38:48+08:00",
-        "reason": ""
+        "reason": "成交额不可用：ValueError"
       }
     },
     "market_sentiment": {
-      "value": 5095,
+      "value": 5007,
       "change_pct": null,
       "history": [],
-      "up_count": 4477,
-      "down_count": 618,
-      "limit_up": 25,
-      "limit_down": 4,
+      "up_count": 1585,
+      "down_count": 3422,
+      "limit_up": 57,
+      "limit_down": 22,
       "meta": {
         "status": "fresh",
-        "source": "东方财富 · 上证综指＋深证综指成分涨跌家数（含B股，不含北交所） / AKShare · A股涨跌停池",
+        "source": "乐咕乐股 · 沪深A股赚钱效应快照",
         "trade_date": "2026-12-18",
-        "fetched_at": "2026-12-18T09:38:48+08:00",
-        "reason": "涨跌停池为独立A股口径（各板块涨跌停制度不同）",
-        "observed_at": "2026-12-18T09:38:51+08:00",
-        "session": "intraday"
+        "fetched_at": "2026-12-19T00:26:53+08:00",
+        "reason": "独立备用口径：沪深A股（不含B股）；涨跌停使用同一来源",
+        "observed_at": "2026-12-18T15:00:00+08:00",
+        "session": "closed"
       }
     },
     "north_flow": {
@@ -1894,12 +1894,12 @@
         "status": "cached",
         "source": "东方财富 · 沪深港通北向合计历史净买额",
         "trade_date": "2024-08-16",
-        "fetched_at": "2026-12-18T09:38:48+08:00",
+        "fetched_at": "2026-12-19T00:26:53+08:00",
         "reason": "2024-08-19起不再披露每日净买额；仅展示此前历史，非当日资金流"
       }
     },
     "panic_index": {
-      "value": 12.8,
+      "value": 51.0,
       "change_pct": null,
       "history": [
         {
@@ -2003,21 +2003,21 @@
           "value": 44.9
         }
       ],
-      "label": "乐观",
+      "label": "恐慌",
       "components": [
         {
           "name": "下跌占比",
-          "score": 12.13,
+          "score": 68.34,
           "base_weight": 0.4,
           "weight": 0.5714285714285715,
-          "contribution": 6.93
+          "contribution": 39.05
         },
         {
           "name": "跌停占比",
-          "score": 13.79,
+          "score": 27.85,
           "base_weight": 0.3,
           "weight": 0.4285714285714286,
-          "contribution": 5.91
+          "contribution": 11.93
         }
       ],
       "calculation_mode": "partial",
@@ -2026,9 +2026,9 @@
         "status": "fresh",
         "source": "Sentiment Lab · 自定义公式 v2",
         "trade_date": "2026-12-18",
-        "fetched_at": "2026-12-18T09:38:48+08:00",
+        "fetched_at": "2026-12-19T00:26:53+08:00",
         "reason": "参考评分：有效输入覆盖原公式70%，按有效权重归一；盘中或不同日的成交额不纳入，不与完整收盘评分直接比较，不写入收盘历史",
-        "session": "intraday"
+        "session": "closed"
       }
     }
   },
@@ -2402,7 +2402,7 @@
         "status": "fresh",
         "source": "Yahoo Finance · ^VIX",
         "trade_date": "2026-12-17",
-        "fetched_at": "2026-12-18T09:38:48+08:00",
+        "fetched_at": "2026-12-19T00:26:53+08:00",
         "reason": ""
       }
     },
@@ -2775,7 +2775,7 @@
         "status": "fresh",
         "source": "Yahoo Finance · ^GSPC",
         "trade_date": "2026-12-17",
-        "fetched_at": "2026-12-18T09:38:48+08:00",
+        "fetched_at": "2026-12-19T00:26:53+08:00",
         "reason": ""
       }
     }
