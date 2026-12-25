@@ -1,17 +1,13 @@
 {
   "schema_version": 2,
-  "update_time": "2026-12-25T10:42:57+08:00",
+  "update_time": "2026-12-26T01:19:00+08:00",
   "mode": "live",
   "a_share": {
     "indexes": [
       {
-        "value": 3583.72,
-        "change_pct": 0.14,
+        "value": 3557.74,
+        "change_pct": -0.72,
         "history": [
-          {
-            "date": "2026-08-13",
-            "value": 3926.96
-          },
           {
             "date": "2026-08-14",
             "value": 3927.18
@@ -367,26 +363,26 @@
           {
             "date": "2026-12-24",
             "value": 3583.72
+          },
+          {
+            "date": "2026-12-25",
+            "value": 3557.74
           }
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
-          "trade_date": "2026-12-24",
-          "fetched_at": "2026-12-25T10:42:57+08:00",
+          "source": "腾讯财经 · 指数日线备用源",
+          "trade_date": "2026-12-25",
+          "fetched_at": "2026-12-26T01:19:00+08:00",
           "reason": ""
         },
         "code": "000001",
         "name": "上证指数"
       },
       {
-        "value": 10478.06,
-        "change_pct": 0.39,
+        "value": 10310.05,
+        "change_pct": -1.6,
         "history": [
-          {
-            "date": "2026-08-13",
-            "value": 14289.44
-          },
           {
             "date": "2026-08-14",
             "value": 14354.31
@@ -742,26 +738,26 @@
           {
             "date": "2026-12-24",
             "value": 10478.06
+          },
+          {
+            "date": "2026-12-25",
+            "value": 10310.05
           }
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
-          "trade_date": "2026-12-24",
-          "fetched_at": "2026-12-25T10:42:57+08:00",
+          "source": "腾讯财经 · 指数日线备用源",
+          "trade_date": "2026-12-25",
+          "fetched_at": "2026-12-26T01:19:00+08:00",
           "reason": ""
         },
         "code": "399001",
         "name": "深证成指"
       },
       {
-        "value": 2238.04,
-        "change_pct": 0.48,
+        "value": 2189.33,
+        "change_pct": -2.18,
         "history": [
-          {
-            "date": "2026-08-13",
-            "value": 3586.04
-          },
           {
             "date": "2026-08-14",
             "value": 3626.3
@@ -1117,13 +1113,17 @@
           {
             "date": "2026-12-24",
             "value": 2238.04
+          },
+          {
+            "date": "2026-12-25",
+            "value": 2189.33
           }
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
-          "trade_date": "2026-12-24",
-          "fetched_at": "2026-12-25T10:42:57+08:00",
+          "source": "腾讯财经 · 指数日线备用源",
+          "trade_date": "2026-12-25",
+          "fetched_at": "2026-12-26T01:19:00+08:00",
           "reason": ""
         },
         "code": "399006",
@@ -1499,11 +1499,11 @@
       "vs_20day_avg": -25.09,
       "baseline_days": 20,
       "meta": {
-        "status": "fresh",
+        "status": "cached",
         "source": "东方财富 · 上证综指与深证综指日线成交额（含B股，不含北交所；亿元）",
         "trade_date": "2026-12-24",
         "fetched_at": "2026-12-25T10:42:57+08:00",
-        "reason": ""
+        "reason": "成交额不可用：ValueError"
       }
     },
     "market_sentiment": {
@@ -1515,11 +1515,11 @@
       "limit_up": 22,
       "limit_down": 40,
       "meta": {
-        "status": "fresh",
+        "status": "cached",
         "source": "乐咕乐股 · 沪深A股赚钱效应快照",
         "trade_date": "2026-12-25",
         "fetched_at": "2026-12-25T10:42:57+08:00",
-        "reason": "独立备用口径：沪深A股（不含B股）；涨跌停使用同一来源",
+        "reason": "市场广度主备源不可用：ValueError",
         "observed_at": "2026-12-25T10:40:00+08:00",
         "session": "intraday"
       }
@@ -1894,7 +1894,7 @@
         "status": "cached",
         "source": "东方财富 · 沪深港通北向合计历史净买额",
         "trade_date": "2024-08-16",
-        "fetched_at": "2026-12-25T10:42:57+08:00",
+        "fetched_at": "2026-12-26T01:19:00+08:00",
         "reason": "2024-08-19起不再披露每日净买额；仅展示此前历史，非当日资金流"
       }
     },
@@ -2043,10 +2043,10 @@
       "calculation_mode": "partial",
       "coverage": 0.7,
       "meta": {
-        "status": "fresh",
+        "status": "cached",
         "source": "Sentiment Lab · 自定义公式 v2",
         "trade_date": "2026-12-25",
-        "fetched_at": "2026-12-25T10:42:57+08:00",
+        "fetched_at": "2026-12-26T01:19:00+08:00",
         "reason": "参考评分：有效输入覆盖原公式70%，按有效权重归一；盘中或不同日的成交额不纳入，不与完整收盘评分直接比较，不写入收盘历史",
         "session": "intraday"
       }
@@ -2422,7 +2422,7 @@
         "status": "fresh",
         "source": "Yahoo Finance · ^VIX",
         "trade_date": "2026-12-24",
-        "fetched_at": "2026-12-25T10:42:57+08:00",
+        "fetched_at": "2026-12-26T01:19:00+08:00",
         "reason": ""
       }
     },
@@ -2795,7 +2795,7 @@
         "status": "fresh",
         "source": "Yahoo Finance · ^GSPC",
         "trade_date": "2026-12-24",
-        "fetched_at": "2026-12-25T10:42:57+08:00",
+        "fetched_at": "2026-12-26T01:19:00+08:00",
         "reason": ""
       }
     }
