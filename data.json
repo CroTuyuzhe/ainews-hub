@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "update_time": "2027-01-01T02:00:25+08:00",
+  "update_time": "2027-01-01T11:00:32+08:00",
   "mode": "live",
   "a_share": {
     "indexes": [
@@ -371,9 +371,9 @@
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
+          "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-31",
-          "fetched_at": "2027-01-01T02:00:25+08:00",
+          "fetched_at": "2027-01-01T11:00:32+08:00",
           "reason": ""
         },
         "code": "000001",
@@ -746,9 +746,9 @@
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
+          "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-31",
-          "fetched_at": "2027-01-01T02:00:25+08:00",
+          "fetched_at": "2027-01-01T11:00:32+08:00",
           "reason": ""
         },
         "code": "399001",
@@ -1121,9 +1121,9 @@
         ],
         "meta": {
           "status": "fresh",
-          "source": "东方财富 · 指数日线",
+          "source": "腾讯财经 · 指数日线备用源",
           "trade_date": "2026-12-31",
-          "fetched_at": "2027-01-01T02:00:25+08:00",
+          "fetched_at": "2027-01-01T11:00:32+08:00",
           "reason": ""
         },
         "code": "399006",
@@ -1499,11 +1499,11 @@
       "vs_20day_avg": -8.46,
       "baseline_days": 20,
       "meta": {
-        "status": "fresh",
+        "status": "cached",
         "source": "东方财富 · 上证综指与深证综指日线成交额（含B股，不含北交所；亿元）",
         "trade_date": "2026-12-31",
         "fetched_at": "2027-01-01T02:00:25+08:00",
-        "reason": ""
+        "reason": "成交额不可用：ValueError"
       }
     },
     "market_sentiment": {
@@ -1518,7 +1518,7 @@
         "status": "fresh",
         "source": "东方财富 · 上证综指＋深证综指成分涨跌家数（含B股，不含北交所） / AKShare · A股涨跌停池",
         "trade_date": "2026-12-31",
-        "fetched_at": "2027-01-01T02:00:25+08:00",
+        "fetched_at": "2027-01-01T11:00:32+08:00",
         "reason": "涨跌停池为独立A股口径（各板块涨跌停制度不同）",
         "observed_at": "2026-12-31T16:11:57+08:00",
         "session": "closed"
@@ -1894,7 +1894,7 @@
         "status": "cached",
         "source": "东方财富 · 沪深港通北向合计历史净买额",
         "trade_date": "2024-08-16",
-        "fetched_at": "2027-01-01T02:00:25+08:00",
+        "fetched_at": "2027-01-01T11:00:32+08:00",
         "reason": "2024-08-19起不再披露每日净买额；仅展示此前历史，非当日资金流"
       }
     },
@@ -2059,10 +2059,10 @@
       "calculation_mode": "complete",
       "coverage": 1,
       "meta": {
-        "status": "fresh",
+        "status": "cached",
         "source": "Sentiment Lab · 自定义公式 v2",
         "trade_date": "2026-12-31",
-        "fetched_at": "2027-01-01T02:00:25+08:00",
+        "fetched_at": "2027-01-01T11:00:32+08:00",
         "reason": "同日完整输入，按原公式40% / 30% / 30%计算",
         "session": "closed"
       }
@@ -2070,13 +2070,9 @@
   },
   "us_market": {
     "vix": {
-      "value": 16.82,
-      "change_pct": 8.17,
+      "value": 17.69,
+      "change_pct": 5.17,
       "history": [
-        {
-          "date": "2026-08-26",
-          "value": 15.21
-        },
         {
           "date": "2026-08-27",
           "value": 14.51
@@ -2432,24 +2428,24 @@
         {
           "date": "2026-12-30",
           "value": 16.82
+        },
+        {
+          "date": "2026-12-31",
+          "value": 17.69
         }
       ],
       "meta": {
         "status": "fresh",
         "source": "Yahoo Finance · ^VIX",
-        "trade_date": "2026-12-30",
-        "fetched_at": "2027-01-01T02:00:25+08:00",
+        "trade_date": "2026-12-31",
+        "fetched_at": "2027-01-01T11:00:32+08:00",
         "reason": ""
       }
     },
     "sp500": {
-      "value": 7331.44,
-      "change_pct": -0.84,
+      "value": 7265.61,
+      "change_pct": -0.9,
       "history": [
-        {
-          "date": "2026-08-24",
-          "value": 7652.86
-        },
         {
           "date": "2026-08-25",
           "value": 7677.28
@@ -2805,13 +2801,17 @@
         {
           "date": "2026-12-30",
           "value": 7331.44
+        },
+        {
+          "date": "2026-12-31",
+          "value": 7265.61
         }
       ],
       "meta": {
         "status": "fresh",
         "source": "Yahoo Finance · ^GSPC",
-        "trade_date": "2026-12-30",
-        "fetched_at": "2027-01-01T02:00:25+08:00",
+        "trade_date": "2026-12-31",
+        "fetched_at": "2027-01-01T11:00:32+08:00",
         "reason": ""
       }
     }
